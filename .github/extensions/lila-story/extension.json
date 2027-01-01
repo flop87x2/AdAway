@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "initialization": "module",
+  "canvases": [
+    {
+      "id": "lila-story",
+      "displayName": "Przygoda Lili",
+      "description": "Czytaj polską, podzieloną na sceny opowieść o Lili, która odkrywa, że jest syreną."
+    }
+  ]
+}
